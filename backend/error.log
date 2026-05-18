@@ -1,0 +1,18 @@
+{"level":"error","message":"Cannot destructure property 'friendId' of 'req.body' as it is undefined.","timestamp":"2026-02-19T16:20:05.473Z"}
+{"level":"error","message":"to is not defined","timestamp":"2026-02-19T16:20:33.898Z"}
+{"level":"error","message":"Invalid Credentials","timestamp":"2026-02-19T16:22:13.555Z"}
+{"level":"error","message":"request accepted already","timestamp":"2026-02-19T16:32:21.456Z"}
+{"level":"error","message":"request accepted already","timestamp":"2026-02-19T16:32:32.539Z"}
+{"level":"error","message":"path must be absolute or specify root to res.sendFile","timestamp":"2026-02-20T08:54:16.305Z"}
+{"level":"error","message":"Invalid Credentials","timestamp":"2026-05-18T06:30:11.904Z"}
+{"level":"error","message":"Invalid Credentials","timestamp":"2026-05-18T06:30:17.052Z"}
+{"level":"error","message":"members is not defined","timestamp":"2026-05-18T06:33:56.542Z"}
+{"level":"error","message":"Member not present in the group","timestamp":"2026-05-18T06:36:34.453Z"}
+{"level":"error","message":"Message validation failed: conversationId: Path `conversationId` is required.","timestamp":"2026-05-18T06:39:25.942Z"}
+{"level":"error","message":"All users are already members","timestamp":"2026-05-18T06:41:24.253Z"}
+{"level":"error","message":"Cannot destructure property 'groupName' of 'req.body' as it is undefined.","timestamp":"2026-05-18T06:41:47.594Z"}
+{"level":"error","message":"Cannot read properties of null (reading 'admins')","timestamp":"2026-05-18T06:42:30.074Z"}
+{"level":"error","message":"Cannot read properties of null (reading 'admins')","timestamp":"2026-05-18T06:43:00.779Z"}
+{"level":"error","message":"Group Not Found","timestamp":"2026-05-18T06:44:34.014Z"}
+{"level":"error","message":"No fields provided to update","timestamp":"2026-05-18T06:45:11.156Z"}
+{"level":"error","message":"Group does not have an image","timestamp":"2026-05-18T06:45:57.836Z"}
